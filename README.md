@@ -1,5 +1,7 @@
 # MSCCL
 
+***The MSCCL Project has evolved into [MSCCL++](https://github.com/microsoft/mscclpp).***
+
 Microsoft Collective Communication Library (MSCCL) is a platform to execute custom collective communication algorithms for multiple accelerators supported by Microsoft Azure.
 
 ## Introduction
